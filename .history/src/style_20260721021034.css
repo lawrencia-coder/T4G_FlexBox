@@ -1,0 +1,21 @@
+
+
+
+h2{
+    text-decoration: underline;
+    font-size: 15px;
+    background-color: #d9d137;
+    display: flex;
+    justify-content: space-around; 
+    text-decoration:none ;
+}
+
+.main{
+    background-color: rgb(236, 238, 201);
+    text-decoration: none;
+}
+  
+.tulip{
+    background-color: aliceblue;
+    border-radius: 10;
+}

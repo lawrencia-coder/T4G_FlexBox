@@ -1,0 +1,47 @@
+
+h1{
+    color: rgb(194, 116, 21);
+}
+
+.boxes{
+    justify-content:space-around;
+    display:flex;
+}
+
+.img1{
+    height: 50%;
+    width: 50%;
+    object-position: center;
+    object-fit: contain;
+}
+
+.img3{
+    height: 400px;
+    width: 500px;
+}
+
+.nav{
+    font-size: 15px;
+    background-color: #dded8e;
+    display: flex;
+    justify-content: space-between; 
+    text-decoration:none ;
+}
+
+.main{
+    background-color: rgb(240, 242, 184);
+    text-decoration: none;
+}
+  
+.tulip{
+    background-color: aliceblue;
+    size: 10px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: smaller;
+}
+h3{
+    color: darkgoldenrod;
+    height: 30px;
+    
+}
+

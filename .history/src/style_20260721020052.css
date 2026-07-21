@@ -1,0 +1,21 @@
+
+.img{
+    display: flex;
+    align-items: center;
+}
+
+
+h2{
+    text-decoration: underline;
+    font-size: 15px;
+    background-color: #d9d137;
+    display: flex;
+    justify-content: space-around; 
+    text-decoration:none ;
+    image-rendering;
+}
+
+.main{
+    background-color: rgb(236, 239, 186);
+    text-decoration: none;
+}

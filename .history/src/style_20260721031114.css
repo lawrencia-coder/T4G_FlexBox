@@ -1,0 +1,42 @@
+
+h1{
+    color: rgb(194, 116, 21);
+}
+
+.boxes{
+    display: flex;
+    justify-content: space-between;
+}
+
+.img1{
+    height: 25%;
+    width:25%;
+}
+
+.img2{
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+
+.nav{
+    font-size: 15px;
+    background-color: #dded8e;
+    display: flex;
+    justify-content: space-between; 
+    text-decoration:none ;
+}
+
+.main{
+    background-color: rgb(240, 242, 184);
+    text-decoration: none;
+}
+  
+.tulip{
+    background-color: aliceblue;
+    object-position: bottom;
+}
+h3{
+    color: darkgoldenrod;
+}
+

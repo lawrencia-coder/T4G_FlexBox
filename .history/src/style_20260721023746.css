@@ -1,0 +1,33 @@
+
+h1{
+    color: rgb(194, 116, 21);
+}
+
+.boxes{
+    display: flex;
+    justify-content: space-between;
+}
+
+.im
+.nav{
+    text-decoration: underline;
+    font-size: 15px;
+    background-color: #dded8e;
+    display: flex;
+    justify-content: space-between; 
+    text-decoration:none ;
+}
+
+.main{
+    background-color: rgb(240, 242, 184);
+    text-decoration: none;
+}
+  
+.tulip{
+    background-color: aliceblue;
+    border-radius: 10px;
+}
+h3{
+    color: darkgoldenrod;
+}
+

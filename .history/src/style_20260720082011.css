@@ -1,0 +1,17 @@
+
+
+
+
+h2{
+    text-decoration: underline;
+    font-size: 20px;
+    background-color: grey;
+    display: flex;
+    justify-content: space-between; 
+    text-decoration:none ;
+}
+
+.main{
+    background-color: darkslategrey;
+}
+

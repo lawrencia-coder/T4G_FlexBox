@@ -1,0 +1,28 @@
+
+h1{
+    color: darkorange;
+    text-shadow: black;
+}
+
+.nav{
+    text-decoration: underline;
+    font-size: 15px;
+    background-color: #060606;
+    display: flex;
+    justify-content: space-between; 
+    text-decoration:none ;
+}
+
+.main{
+    background-color: rgb(200, 203, 130);
+    text-decoration: none;
+}
+  
+.tulip{
+    background-color: aliceblue;
+    border-radius: 10px;
+}
+h3{
+    color: darkgoldenrod;
+}
+

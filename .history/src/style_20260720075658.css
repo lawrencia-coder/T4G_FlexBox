@@ -1,0 +1,13 @@
+.navigation{
+    background-color: rgb(35, 61, 87);
+    text-decoration: none;
+    display: flex;
+    justify-content: space-between;
+} 
+
+.nav ul{
+display: flex;
+justify-content: space-around;
+text-decoration: ;
+}
+
