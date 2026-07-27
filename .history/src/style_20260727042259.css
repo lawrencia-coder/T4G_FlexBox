@@ -1,0 +1,127 @@
+
+h1{
+    color: rgb(194, 116, 21);
+}
+
+.boxes{
+    justify-content:space-around;
+    display:flex;
+}
+
+.img1{
+height: 300px;
+width: 450px;
+}
+
+.img2{
+    height: 100%;
+    width: 100%;
+    object-position: center;
+    object-fit: contain;
+}
+
+.img3{
+    height: 400px;
+    width: 300px;
+    object-fit: contain;
+}
+
+.img4{
+    height: 250px;
+    width: 300px;
+    justify-content: space-between;
+}
+
+.nav{
+    font-size: 15px;
+    background-color: #f7e5cb;
+    display: flex;
+    justify-content: space-between; 
+    text-decoration:none ;
+}
+
+.main{
+    background-color: rgb(245, 225, 172);
+    text-decoration: none;
+}
+  
+.tulip{
+    size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: small;
+}
+h3{
+    color: darkgoldenrod;
+    height: 30px;
+    
+}
+button{
+    background-color: antiquewhite;
+}
+button:hover{
+    color: rgb(243, 241, 239);
+    background-color: burlywood; 
+}
+
+.order{
+    display: flex;
+    justify-content: space-between;
+}
+
+.order p{
+    color: rgb(109, 78, 39);
+}
+
+h2{
+    color: black;
+}
+
+/* Hero Section */
+.hero {
+  background: url('images/hero-banner.jpg') center/cover no-repeat;
+  text-align: center;
+  padding: 80px 20px;
+  color: white;
+}
+.hero h1 { font-family: 'Playfair Display', serif; font-size: 3rem; }
+.hero p { font-size: 1.2rem; margin-top: 10px; }
+
+/* Navigation */
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+}
+.nav a {
+  text-decoration: none;
+  color: #3d405b;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+.nav a:hover { color: #e07a5f; }
+
+/* Product Cards */
+.boxes div {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+.boxes div:hover { transform: translateY(-5px); }
+.img3 { width: 100%; border-radius: 8px; }
+
+/* Order Buttons */
+.order button {
+  background: #81b29a;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.order button:hover { background: #3d405b; }
+
+
